@@ -7,7 +7,7 @@ category: system
 version: 0.1.1
 summary: Connect your Garmin. Health and your other apps get read-only Body Battery, sleep, HRV, heart rate and activity.
 tags: [data]
-license: GPL-3.0-only
+license: MIT
 icon: icon.png
 source: https://github.com/oscarhenrycollins/wizard-garmin
 runtime:

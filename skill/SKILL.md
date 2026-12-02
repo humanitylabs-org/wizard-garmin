@@ -3,7 +3,7 @@ name: wizard-garmin
 description: Use when the owner asks about his Garmin connection, Garmin setup, key or sync. Health questions go to Health.
 version: 0.1.1
 author: Humanity Labs
-license: GPL-3.0-only
+license: MIT
 metadata:
   hermes:
     tags: [garmin, health-data, connector]
