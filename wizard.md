@@ -4,7 +4,7 @@ id: wizard-garmin
 name: Garmin
 type: external
 category: system
-version: 0.1.2
+version: 0.1.3
 summary: Connect your Garmin. Health and your other apps get read-only Body Battery, sleep, HRV, heart rate and activity.
 tags: [data]
 license: MIT
