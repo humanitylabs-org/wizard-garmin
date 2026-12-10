@@ -1,7 +1,7 @@
 ---
 name: wizard-garmin
 description: Use when the owner asks about his Garmin connection, Garmin setup, key or sync. Health questions go to Health.
-version: 0.1.1
+version: 0.1.2
 author: Humanity Labs
 license: MIT
 metadata:
